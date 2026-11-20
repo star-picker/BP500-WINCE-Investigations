@@ -1,0 +1,120 @@
+{
+    "file":  "payload.bin",
+    "size":  8784,
+    "size_hex":  "0x2250",
+    "max_size":  "0x26C0",
+    "load_addr":  "0x3A00",
+    "entry":  "0x00003A00",
+    "symbols":  [
+                    {
+                        "name":  "nand_payload_entry",
+                        "addr":  "0x00003A00",
+                        "type":  "T"
+                    },
+                    {
+                        "name":  "memset",
+                        "addr":  "0x000050C8",
+                        "type":  "T"
+                    },
+                    {
+                        "name":  "memcpy",
+                        "addr":  "0x000050E4",
+                        "type":  "T"
+                    },
+                    {
+                        "name":  "dbg_reset",
+                        "addr":  "0x00005104",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "res_set",
+                        "addr":  "0x00005124",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "dbg_str",
+                        "addr":  "0x00005148",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "dbg_ch",
+                        "addr":  "0x00005178",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "hw_init",
+                        "addr":  "0x000051B0",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "dbg_hex",
+                        "addr":  "0x0000549C",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "reset_block",
+                        "addr":  "0x00005550",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "nand_send",
+                        "addr":  "0x000056B4",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "wait_ready",
+                        "addr":  "0x00005840",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "delay_loop",
+                        "addr":  "0x000058B0",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "g_dump32",
+                        "addr":  "0x000058D8",
+                        "type":  "t"
+                    },
+                    {
+                        "name":  "g_desc",
+                        "addr":  "0x00005AA0",
+                        "type":  "d"
+                    },
+                    {
+                        "name":  "g_cmd",
+                        "addr":  "0x00005C20",
+                        "type":  "d"
+                    },
+                    {
+                        "name":  "g_tmp",
+                        "addr":  "0x00005C40",
+                        "type":  "d"
+                    },
+                    {
+                        "name":  "__bss_start",
+                        "addr":  "0x00005C50",
+                        "type":  "B"
+                    },
+                    {
+                        "name":  "g_dbg_len",
+                        "addr":  "0x00005C50",
+                        "type":  "b"
+                    },
+                    {
+                        "name":  "g_cs",
+                        "addr":  "0x00005C54",
+                        "type":  "b"
+                    },
+                    {
+                        "name":  "g_inited",
+                        "addr":  "0x00005C58",
+                        "type":  "b"
+                    },
+                    {
+                        "name":  "__bss_end",
+                        "addr":  "0x00005C5C",
+                        "type":  "B"
+                    }
+                ]
+}

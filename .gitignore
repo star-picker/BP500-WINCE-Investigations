@@ -1,0 +1,25 @@
+# build artifacts
+*.obj
+*.o
+*.map
+*.elf
+*.bin
+*.exe
+*.dll
+dist/
+
+# python
+__pycache__/
+*.pyc
+
+# local research data (never published)
+dump/
+dump2/
+backup/
+backup2/
+*.db
+*.log
+
+# os noise
+.DS_Store
+Thumbs.db
