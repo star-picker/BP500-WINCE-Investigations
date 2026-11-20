@@ -13,6 +13,3 @@
 
 ## Reverse engineering / unlock
 - [CRACK-METHOD-desktop.md](CRACK-METHOD-desktop.md) - startup path -> explorer unlock method
-- [MATS-full-analysis.md](MATS-full-analysis.md) - bank application analysis
-- [RE-MATS-report.md](RE-MATS-report.md) - early reverse-engineering report
-- [decomp-modules.md](decomp-modules.md) - decompiled function index by module
